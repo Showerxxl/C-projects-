@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_IDZ", "First_IDZ\First_IDZ.csproj", "{B971DA61-18EA-4091-B551-94FA0B09FAFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B971DA61-18EA-4091-B551-94FA0B09FAFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B971DA61-18EA-4091-B551-94FA0B09FAFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B971DA61-18EA-4091-B551-94FA0B09FAFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B971DA61-18EA-4091-B551-94FA0B09FAFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
